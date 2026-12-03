@@ -1,0 +1,13 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+data/raw/
+*.tar.gz
+*.zip
+*.pt
+*.pth
+checkpoints/
+~$*.docx
+~$*.pptx
+.DS_Store
+Thumbs.db
