@@ -1,6 +1,6 @@
-# Hướng dẫn cho Thật: Reverse trong 2 phiên Kaggle
+﻿# Hướng dẫn cho Thật: Reverse trong 2 phiên Kaggle
 
-**Nhánh:** `that` · **Notebook:** `notebooks/that_algorithmic.ipynb` (huấn luyện), `notebooks/that_demo.ipynb` (demo) · **Bảng gốc:** Bảng 4, cột Reverse
+**Nhánh:** `that` · **Notebook:** `notebooks/that_reverse.ipynb` (huấn luyện), `notebooks/that_demo.ipynb` (demo) · **Bảng gốc:** Bảng 4, cột Reverse
 
 | Mô hình | char-acc (gốc) | seq-acc (gốc) |
 |---|---|---|
@@ -22,9 +22,9 @@
 
 ## Bước 1: Tạo 2 notebook trên Kaggle
 
-Làm 2 lần (phiên A và phiên B): **New Notebook → File → Import Notebook** → `that_algorithmic.ipynb` → **Settings: GPU T4 x1**.
+Làm 2 lần (phiên A và phiên B): **New Notebook → File → Import Notebook** → `that_reverse.ipynb` → **Settings: GPU T4 x1**.
 
-Trong **ô Cấu hình** của mỗi notebook, đặt `QUICK = False`, `TASK = "reverse"`, rồi dán danh sách `JOBS` tương ứng:
+Trong **ô Cấu hình** của mỗi notebook, đặt `QUICK = False`, rồi dán danh sách `JOBS` tương ứng:
 
 ### Phiên A: UT
 
@@ -62,7 +62,7 @@ Sau đó: **Save Version → Save & Run All (Commit)** cho cả 2 notebook. Phi�
 
 ## Bước 2: Khi 2 phiên chạy xong
 
-1. Tab **Output** → tải toàn bộ `outputs/e2_algorithmic/` của cả 2 phiên.
+1. Tab **Output** → tải toàn bộ `outputs/reverse/` của cả 2 phiên.
 2. `*.json`, `*.png`, `*.csv` → chép vào `docs/results/e2_algorithmic/` → commit:
    ```bash
    git checkout that
@@ -75,8 +75,8 @@ Sau đó: **Save Version → Save & Run All (Commit)** cho cả 2 notebook. Phi�
 
 ## Bước 3: Tổng hợp
 
-1. Chép JSON của **cả 2 phiên** vào cùng thư mục `outputs/e2_algorithmic/` (cạnh notebook trên máy).
-2. Chạy **ô 1** (siêu tham số) và **ô 6–7**. **Không** chạy ô 5.
+1. Chép JSON của **cả 2 phiên** vào cùng thư mục `outputs/reverse/` (cạnh notebook trên máy).
+2. Đặt `QUICK = False`, chạy mọi ô **trừ ô chạy JOBS** (ô có `for job in JOBS`).
 3. Nhận được `reverse_comparison.csv` (mỗi dòng là một mô hình hoặc ablation, kèm cột gốc và Δ) và `reverse_char_acc_by_length.png`.
 
 ## Phân tích để viết báo cáo
