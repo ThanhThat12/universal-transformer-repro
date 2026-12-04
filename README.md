@@ -1,20 +1,20 @@
-# Reproducing Universal Transformers
+﻿# Reproducing Universal Transformers
 
 | | |
 |---|---|
 | **Tên học phần** | Các hệ thống thông minh |
-| **Lớp học phần** | `<mã lớp HP>` |
+| **Lớp học phần** | 1024100.2610.22.10 |
 | **Giảng viên** | TS. Ninh Khánh Duy |
-| **Nhóm** | `<STT nhóm>` |
+| **Nhóm** | 15 |
 | **Tên đề tài (bài báo)** | *Universal Transformers*: M. Dehghani, S. Gouws, O. Vinyals, J. Uszkoreit, Ł. Kaiser. ICLR 2019. [arXiv:1807.03819](https://arxiv.org/abs/1807.03819) |
 
 ## Thành viên nhóm
 
 | STT | Họ và tên | MSSV | GitHub ID | Thực nghiệm | Nhánh |
 |---|---|---|---|---|---|
-| 1 | `<Họ tên>` Thật | `<MSSV>` | [@ThanhThat12](https://github.com/ThanhThat12) | Reverse (Bảng 4) | `that` |
-| 2 | `<Họ tên>` Quang | `<MSSV>` | [@`<github-id>`](https://github.com/) | bAbI QA + ponder time (Bảng 1) | `quang` |
-| 3 | `<Họ tên>` Toàn | `<MSSV>` | [@`<github-id>`](https://github.com/) | Learning to Execute (Bảng 5, 6) | `toan` |
+| 1 | Lê Nguyễn Thành Thật | 102220253 | [@ThanhThat12](https://github.com/ThanhThat12) | Reverse (Bảng 4) | `that` |
+| 2 | Trần Xuân Quang | 102220247 | [@`<github-id>`](https://github.com/) | bAbI QA + ponder time (Bảng 1) | `quang` |
+| 3 | Trần Minh Toàn | 102220171 | [@`<github-id>`](https://github.com/) | Learning to Execute (Bảng 5, 6) | `toan` |
 
 Đóng góp mã nguồn của từng thành viên: xem tab **Insights → Contributors** và lịch sử commit trên từng nhánh.
 
