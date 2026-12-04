@@ -1,22 +1,40 @@
 # Reproducing Universal Transformers
 
-Tái lập thực nghiệm bài báo **Universal Transformers** (Dehghani et al., ICLR 2019, [arXiv:1807.03819](https://arxiv.org/abs/1807.03819)).
+| | |
+|---|---|
+| **Tên học phần** | Các hệ thống thông minh |
+| **Lớp học phần** | `<mã lớp HP>` |
+| **Giảng viên** | TS. Ninh Khánh Duy |
+| **Nhóm** | `<STT nhóm>` |
+| **Tên đề tài (bài báo)** | *Universal Transformers*: M. Dehghani, S. Gouws, O. Vinyals, J. Uszkoreit, Ł. Kaiser. ICLR 2019. [arXiv:1807.03819](https://arxiv.org/abs/1807.03819) |
 
-## Thành viên & nhánh
+## Thành viên nhóm
 
-| Thành viên | Thực nghiệm | Nhánh | Notebook |
-|---|---|---|---|
-| Thật | Copy / Reverse / Addition (Bảng 4) | `that` | `notebooks/that_algorithmic.ipynb` |
-| Quang | bAbI QA + ponder time (Bảng 1) | `quang` | `notebooks/quang_babi.ipynb` |
-| Toàn | Learning to Execute (Bảng 5, 6) | `toan` | `notebooks/toan_lte.ipynb` |
+| STT | Họ và tên | MSSV | GitHub ID | Thực nghiệm | Nhánh |
+|---|---|---|---|---|---|
+| 1 | `<Họ tên>` Thật | `<MSSV>` | [@ThanhThat12](https://github.com/ThanhThat12) | Reverse (Bảng 4) | `that` |
+| 2 | `<Họ tên>` Quang | `<MSSV>` | [@`<github-id>`](https://github.com/) | bAbI QA + ponder time (Bảng 1) | `quang` |
+| 3 | `<Họ tên>` Toàn | `<MSSV>` | [@`<github-id>`](https://github.com/) | Learning to Execute (Bảng 5, 6) | `toan` |
+
+Đóng góp mã nguồn của từng thành viên: xem tab **Insights → Contributors** và lịch sử commit trên từng nhánh.
+
+---
+
+Tái lập thực nghiệm bài báo **Universal Transformers** bằng PyTorch trên GPU Kaggle/Colab.
 
 ## Cấu trúc
 
 ```
 data/         dữ liệu (hướng dẫn tải trong data/README.md; file lớn không commit)
 docs/         kế hoạch, cấu hình gốc, kết quả bài gốc, hướng dẫn Git, nhật ký thực nghiệm
-notebooks/    mỗi thành viên 1 notebook (chạy trên Colab / Kaggle)
+notebooks/    notebook của từng thành viên (chạy trên Kaggle / Colab)
 ```
+
+| Thành viên | Notebook | Hướng dẫn |
+|---|---|---|
+| Thật | `notebooks/that_reverse.ipynb`, `notebooks/that_demo.ipynb` | `docs/guide_that.md` |
+| Quang | `notebooks/quang_babi.ipynb` | |
+| Toàn | `notebooks/toan_lte.ipynb` | |
 
 ## Cách làm việc
 
@@ -24,7 +42,6 @@ notebooks/    mỗi thành viên 1 notebook (chạy trên Colab / Kaggle)
 git clone https://github.com/ThanhThat12/universal-transformer-repro.git
 cd universal-transformer-repro
 git checkout that        # hoặc quang / toan
-# ... làm việc trong notebook của bạn ...
 git add . && git commit -m "mô tả ngắn" && git push
 ```
 
