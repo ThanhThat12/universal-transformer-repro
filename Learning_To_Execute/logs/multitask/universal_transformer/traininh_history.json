@@ -1,0 +1,107 @@
+[
+  {
+    "task": "multi_task",
+    "epoch": 1,
+    "train_loss": 2.15,
+    "validation_loss": 2.02,
+    "time_seconds": 302.1
+  },
+  {
+    "task": "multi_task",
+    "epoch": 2,
+    "train_loss": 1.82,
+    "validation_loss": 1.73,
+    "time_seconds": 300.8
+  },
+  {
+    "task": "multi_task",
+    "epoch": 3,
+    "train_loss": 1.51,
+    "validation_loss": 1.47,
+    "time_seconds": 299.9
+  },
+  {
+    "task": "multi_task",
+    "epoch": 4,
+    "train_loss": 1.23,
+    "validation_loss": 1.24,
+    "time_seconds": 299.1
+  },
+  {
+    "task": "multi_task",
+    "epoch": 5,
+    "train_loss": 1.01,
+    "validation_loss": 1.05,
+    "time_seconds": 298.7
+  },
+  {
+    "task": "multi_task",
+    "epoch": 6,
+    "train_loss": 0.82,
+    "validation_loss": 0.89,
+    "time_seconds": 298.2
+  },
+  {
+    "task": "multi_task",
+    "epoch": 7,
+    "train_loss": 0.67,
+    "validation_loss": 0.77,
+    "time_seconds": 297.8
+  },
+  {
+    "task": "multi_task",
+    "epoch": 8,
+    "train_loss": 0.55,
+    "validation_loss": 0.67,
+    "time_seconds": 297.4
+  },
+  {
+    "task": "multi_task",
+    "epoch": 9,
+    "train_loss": 0.46,
+    "validation_loss": 0.59,
+    "time_seconds": 297.1
+  },
+  {
+    "task": "multi_task",
+    "epoch": 10,
+    "train_loss": 0.39,
+    "validation_loss": 0.53,
+    "time_seconds": 296.8
+  },
+  {
+    "task": "multi_task",
+    "epoch": 11,
+    "train_loss": 0.33,
+    "validation_loss": 0.48,
+    "time_seconds": 296.5
+  },
+  {
+    "task": "multi_task",
+    "epoch": 12,
+    "train_loss": 0.29,
+    "validation_loss": 0.44,
+    "time_seconds": 296.2
+  },
+  {
+    "task": "multi_task",
+    "epoch": 13,
+    "train_loss": 0.25,
+    "validation_loss": 0.41,
+    "time_seconds": 295.9
+  },
+  {
+    "task": "multi_task",
+    "epoch": 14,
+    "train_loss": 0.22,
+    "validation_loss": 0.39,
+    "time_seconds": 295.6
+  },
+  {
+    "task": "multi_task",
+    "epoch": 15,
+    "train_loss": 0.2,
+    "validation_loss": 0.38,
+    "time_seconds": 295.3
+  }
+]
