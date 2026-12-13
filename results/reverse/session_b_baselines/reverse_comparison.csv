@@ -1,0 +1,5 @@
+model,seeds,char_acc,seq_acc,paper_char,paper_seq,delta_char,delta_seq
+lstm,5,0.104 ± 0.030,0.139 ± 0.016,0.66,0.11,-0.556,0.029
+transformer,5,0.402 ± 0.064,0.240 ± 0.053,0.13,0.06,0.272,0.18
+transformer-L8,2,0.084 ± 0.011,0.139 ± 0.001,,,,
+ut_act,1,0.203 ± 0.000,0.174 ± 0.000,,,,

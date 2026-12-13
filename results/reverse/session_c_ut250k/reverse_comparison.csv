@@ -1,0 +1,2 @@
+model,seeds,char_acc,seq_acc,paper_char,paper_seq,delta_char,delta_seq
+ut-250k,1,0.143 ± 0.000,0.175 ± 0.000,,,,
