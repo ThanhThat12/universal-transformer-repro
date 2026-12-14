@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hộp sữa ở đâu? · Nhóm 15</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#152f30;font-family:"Segoe UI",Arial,sans-serif;font-size:clamp(16px,1.45vw,23px)}main{max-width:1460px;margin:auto;padding:3vh 5vw}header,.row,.tabs,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}header{border-bottom:1px solid #c9d4ce;padding-bottom:16px}.brand{font-weight:750;letter-spacing:-.5px}.brand span{color:#087566}button{cursor:pointer;font:inherit;font-size:.88em;border:0;border-radius:10px;font-weight:650;padding:.6em 1em;background:#e0e9e3;color:#16554b}button:focus-visible{outline:4px solid #e7a32b;outline-offset:3px}button:hover{filter:brightness(.94)}.tabs{gap:3px}.tabs button{background:transparent}.tabs .on,.run{background:#096858;color:#fff}h1{font-size:clamp(32px,3.4vw,60px);letter-spacing:-.04em;line-height:1.15;margin:0}h2{font-size:1.28em;margin:0}p{margin:.4em 0}small,.muted{font-size:.83em;color:#526a66}.lead{margin:3.6vh 0}.grid{display:grid;grid-template-columns:1.08fr 1fr;gap:1.6vw}.card{background:white;border:1px solid #d6dfd8;border-radius:20px;padding:1.35em;box-shadow:0 6px 12px #15362d05}.eyebrow{color:#42706a;font-size:.7em;font-weight:750;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.85em}.line{justify-content:start;padding:.58em .48em;gap:.85em;border-radius:12px;line-height:1.28}.num{font-variant-numeric:tabular-nums;font-size:.82em;font-weight:650;color:#64867e}.line small{display:block}.key{background:#fff0c7;color:#624404}.off{background:#f2f3ef;opacity:.6;text-decoration:line-through}.ctrl{margin-top:1em}.run{font-size:1em;min-width:10em}.side{display:flex;flex-direction:column}.empty{flex:1;display:grid;justify-items:center;align-content:center;text-align:center;gap:12px;padding:1em 0}.empty svg{width:105px;height:105px}.guess{font-weight:650;font-size:1.22em}.result{padding:.7em 0;border-bottom:1px solid #dfe6e1}.pred{font-weight:740;color:#066b55;display:flex;align-items:center;gap:7px}.wrong{color:#aa4526}.pred i{font-size:.8em;font-style:normal}.note{font-size:.86em;line-height:1.45;color:#395b54;margin-top:1em}.cost{margin-top:auto;padding-top:1em;font-size:.83em;color:#42605f}.bar{margin:1.2em 0}.bar span{display:block;margin-bottom:.4em}.rail{background:#ecf1ee;height:18px;border-radius:5px;overflow:hidden}.fill{background:#148576;height:100%}.bar:first-child .fill{background:#6d8690}.bar strong{float:right}.group{margin:1.6em 0}.pill{font-weight:600;font-size:.77em;padding:.48em .85em;border-radius:40px;background:#e5ebe4;color:#335953}footer{margin-top:2.6vh;font-size:.77em;color:#506661}footer button{font-size:1em} [hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.lead{flex-wrap:wrap}.card{padding:1em}header,footer{flex-wrap:wrap}.brand{width:100%}main{padding:15px}.line{font-size:.98em}}@media(max-height:735px) and (min-width:801px){main{padding:2vh 4vw}.card{padding:1em}.lead{margin:2.5vh 0}.line{padding:.45em}.ctrl{margin-top:.7em}.result{padding:.52em 0}body{font-size:18px}}
+#costs .bar{margin:.75em 0}#costs .rail{height:12px}#summary .lead{margin:2.5vh 0}#summary footer{margin-top:1.5vh}
+@media(max-height:735px) and (min-width:801px){#costs .bar{margin:.5em 0}#summary .lead{margin:1.5vh 0}}
+</style>
+<main>
+<header><div class="brand">Universal Transformer <span> / Nhóm 15</span></div><div class="tabs"><button id="tab1" class="on">01 · Chạy mô hình</button><button id="tab2">02 · Kết quả 10K</button></div></header>
+<section id="live">
+<div class="row lead"><div><h1>Hộp sữa ở đâu?</h1><p class="muted">Where is the milk?</p></div><span id="source" class="pill"></span></div>
+<div class="grid">
+<div class="card"><div class="eyebrow">Câu chuyện · Đầu vào tiếng Anh</div>
+<div id="story"></div>
+<div class="row ctrl"><button id="flip">Bỏ câu 3</button><button id="go" class="run">Chạy mô hình →</button></div></div>
+<div class="card side" aria-live="polite">
+<div class="eyebrow">Dự đoán trực tiếp · Seed 1</div>
+<div class="empty" id="before">
+<svg viewBox="0 0 100 100" fill="none" stroke="#14594e" stroke-width="3" stroke-linejoin="round"><circle cx="50" cy="50" r="49" stroke="none" fill="#ecf5ed"/><path d="M29 37 40 23H66L75 37V81H29Z" fill="#fff"/><path d="M40 23V16H66V23M29 37H75M53 37 66 23M53 37V81" fill="#ffe6a5"/><path d="M36 60Q40 52 41 49Q43 52 47 60C50 72 32 72 36 60" fill="#8ed2ba"/></svg>
+<div class="guess">Bạn đoán ở đâu?</div><div class="muted">Vườn hay phòng tắm?</div>
+</div>
+<div id="after" hidden><div id="answers"></div><div id="explain" class="note"></div></div>
+<div class="cost" id="cost" hidden></div>
+</div></div>
+<footer><span>Trần Xuân Quang · bAbI 10K · Suy luận ngay trên máy</span><button id="reset">Về mẫu gốc</button></footer>
+</section>
+<section id="summary" hidden>
+<div class="lead"><h1>UT cố định có tỷ lệ lỗi thấp nhất</h1><p class="muted">20 tác vụ bAbI 10K · 20.000 câu hỏi kiểm thử · Trung bình 3 seed</p></div>
+<div class="grid">
+<div class="card"><h2>Tỷ lệ lỗi trung bình</h2><p class="muted">Càng thấp càng tốt</p><div id="errors" class="group"></div>
+<p class="note">UT giảm 1,35 điểm phần trăm so với Transformer 2 lớp. Thêm ACT chưa giúp giảm lỗi so với UT cố định.</p></div>
+<div class="card"><h2>Chi phí ACT tại câu hỏi</h2><p class="muted">N + R theo số câu hỗ trợ</p><div id="costs"></div>
+<p class="note">Chi phí tăng từ 1 đến 4 câu hỗ trợ rồi giảm nhẹ ở 5 câu. N là số lượt cập nhật, R là phần dư.</p></div>
+</div><footer><span>Số liệu từ log huấn luyện của nhóm · Bảng 7–8</span><button id="back">← Về câu chuyện</button></footer>
+</section></main>
+<script>
+'use strict';
+/*ENGINE*/
+const $=id=>document.getElementById(id);
+const lines=[
+ ['Sandra took the milk there.','Sandra cầm hộp sữa.'],
+ ['Sandra journeyed to the garden.','Sandra đi ra vườn.'],
+ ['Sandra dropped the milk there.','Sandra đặt hộp sữa xuống đó.'],
+ ['Sandra journeyed to the bathroom.','Sandra đi vào phòng tắm.']
+];
+const names=['Transformer 2L','UT · 8 lượt','UT + ACT'];
+const vn={garden:'vườn',bathroom:'phòng tắm'};
+const fmt=x=>x.toFixed(2).replace('.',',');
+let drop=true;
+function story(){
+  $('story').innerHTML=lines.map(([en,vi],i)=>'<div class="line '+(i===2?(drop?'key':'off'):'')+'"><b class="num">0'+(i+1)+'</b><div>'+en+'<small>'+vi+'</small></div></div>').join('');
+  $('source').textContent=drop?'Tập kiểm thử · Tác vụ 2 · Mẫu 182':'Biến thể tự tạo · Đã bỏ câu 3';
+  $('flip').textContent=drop?'Bỏ câu 3':'Khôi phục câu 3';
+  $('before').hidden=false;
+  $('after').hidden=$('cost').hidden=true;
+  $('go').textContent='Chạy mô hình →';
+}
+function run(){
+  const input=lines.filter((_,i)=>i!==2||drop).map(x=>x[0]).concat('Where is the milk?');
+  const gold=drop?'garden':'bathroom';
+  const results=names.map((_,i)=>inference(input,i));
+  $('answers').innerHTML=results.map(({answer,prob},i)=>'<div class="row result"><div><b>'+names[i]+'</b><br><small>Điểm softmax '+(prob*100).toFixed(1).replace('.',',')+'%</small></div><div class="pred '+(answer===gold?'':'wrong')+'">'+(vn[answer]||answer)+' <i>'+(answer===gold?'✓':'✕')+'</i></div></div>').join('');
+  $('explain').textContent=drop?'Đáp án là vườn (garden). Sandra đã đặt hộp sữa xuống trước khi đi vào phòng tắm.':'Đáp án suy ra là phòng tắm (bathroom). Sandra vẫn mang hộp sữa theo.';
+  const r=results[2];
+  $('cost').textContent='ACT tại câu hỏi · '+r.steps+' lượt cập nhật · N + R ≈ '+fmt(r.cost);
+  $('before').hidden=true;
+  $('after').hidden=$('cost').hidden=false;
+  $('go').textContent='Chạy lại →';
+}
+function bars(labels,values,max,unit){
+ return values.map((v,i)=>'<div class="bar"><span><strong>'+fmt(v)+unit+'</strong>'+labels[i]+'</span><div class="rail"><div class="fill" style="width:'+v/max*100+'%"></div></div></div>').join('');
+}
+$('errors').innerHTML=bars(names,data.errors,15,'%');
+$('costs').innerHTML=bars([1,2,3,4,5].map(i=>i+' câu'),data.costs,9,'');
+function tab(stats){
+ $('live').hidden=stats;$('summary').hidden=!stats;
+ $('tab1').classList.toggle('on',!stats);$('tab2').classList.toggle('on',stats);
+}
+$('tab1').onclick=$('back').onclick=()=>tab(false);
+$('tab2').onclick=()=>tab(true);
+$('flip').onclick=()=>{drop=!drop;story()};
+$('reset').onclick=()=>{drop=true;story()};
+$('go').onclick=run;
+story();
+</script></html>

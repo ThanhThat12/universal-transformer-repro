@@ -1,0 +1,200 @@
+{
+  "run_name": "babi_10k_transformer-L8_s1",
+  "subset": "en-10k",
+  "model": "transformer",
+  "tag": "L8",
+  "label": "transformer-L8",
+  "seed": 1,
+  "quick": false,
+  "params": 1609404,
+  "gpu": "Tesla T4",
+  "steps_trained": 10500,
+  "best_step": 5500,
+  "best_val": 0.7547,
+  "train_min": 7.75,
+  "test_min": 0.093,
+  "test": {
+    "acc": 0.75165,
+    "mean_error": 24.835,
+    "failed_tasks": 18,
+    "per_task_error": {
+      "1": 5.2,
+      "2": 31.6,
+      "3": 60.8,
+      "4": 28.6,
+      "5": 19.2,
+      "6": 5.1,
+      "7": 20.1,
+      "8": 14.3,
+      "9": 2.2,
+      "10": 11.8,
+      "11": 11.1,
+      "12": 11.8,
+      "13": 7.1,
+      "14": 24.0,
+      "15": 45.1,
+      "16": 54.0,
+      "17": 41.1,
+      "18": 9.2,
+      "19": 92.9,
+      "20": 1.5
+    }
+  },
+  "history": [
+    {
+      "step": 500,
+      "loss": 1.921,
+      "val_acc": 0.3569,
+      "val_err": 64.31
+    },
+    {
+      "step": 1000,
+      "loss": 1.8943,
+      "val_acc": 0.4703,
+      "val_err": 52.97
+    },
+    {
+      "step": 1500,
+      "loss": 1.5165,
+      "val_acc": 0.5427,
+      "val_err": 45.725
+    },
+    {
+      "step": 2000,
+      "loss": 1.8007,
+      "val_acc": 0.5776,
+      "val_err": 42.24
+    },
+    {
+      "step": 2500,
+      "loss": 1.5968,
+      "val_acc": 0.6504,
+      "val_err": 34.96
+    },
+    {
+      "step": 3000,
+      "loss": 1.4584,
+      "val_acc": 0.6986,
+      "val_err": 30.145
+    },
+    {
+      "step": 3500,
+      "loss": 1.2521,
+      "val_acc": 0.7248,
+      "val_err": 27.525
+    },
+    {
+      "step": 4000,
+      "loss": 1.738,
+      "val_acc": 0.7307,
+      "val_err": 26.935
+    },
+    {
+      "step": 4500,
+      "loss": 1.6542,
+      "val_acc": 0.7367,
+      "val_err": 26.33
+    },
+    {
+      "step": 5000,
+      "loss": 1.4649,
+      "val_acc": 0.7321,
+      "val_err": 26.785
+    },
+    {
+      "step": 5500,
+      "loss": 1.6377,
+      "val_acc": 0.7547,
+      "val_err": 24.53
+    },
+    {
+      "step": 6000,
+      "loss": 1.2751,
+      "val_acc": 0.7371,
+      "val_err": 26.285
+    },
+    {
+      "step": 6500,
+      "loss": 1.1784,
+      "val_acc": 0.7412,
+      "val_err": 25.875
+    },
+    {
+      "step": 7000,
+      "loss": 1.5757,
+      "val_acc": 0.7333,
+      "val_err": 26.67
+    },
+    {
+      "step": 7500,
+      "loss": 1.5755,
+      "val_acc": 0.7257,
+      "val_err": 27.435
+    },
+    {
+      "step": 8000,
+      "loss": 1.4976,
+      "val_acc": 0.7186,
+      "val_err": 28.14
+    },
+    {
+      "step": 8500,
+      "loss": 1.2821,
+      "val_acc": 0.7366,
+      "val_err": 26.34
+    },
+    {
+      "step": 9000,
+      "loss": 1.2873,
+      "val_acc": 0.7379,
+      "val_err": 26.205
+    },
+    {
+      "step": 9500,
+      "loss": 1.4244,
+      "val_acc": 0.7348,
+      "val_err": 26.52
+    },
+    {
+      "step": 10000,
+      "loss": 1.1638,
+      "val_acc": 0.7373,
+      "val_err": 26.265
+    },
+    {
+      "step": 10500,
+      "loss": 1.2761,
+      "val_acc": 0.7436,
+      "val_err": 25.64
+    }
+  ],
+  "config": {
+    "subset": "en-10k",
+    "val_ratio": 0.1,
+    "max_facts": 70,
+    "data_seed": 1234,
+    "d_model": 128,
+    "d_ff": 512,
+    "num_heads": 4,
+    "num_steps": 8,
+    "transformer_layers": 8,
+    "dropout": 0.1,
+    "act_epsilon": 0.01,
+    "act_max_steps": 8,
+    "act_bias_init": 1.0,
+    "act_loss_weight": 0.01,
+    "lr_constant": 2.0,
+    "warmup": 8000,
+    "betas": [
+      0.9,
+      0.997
+    ],
+    "eps": 1e-09,
+    "label_smoothing": 0.1,
+    "batch_size": 32,
+    "max_steps": 50000,
+    "eval_every": 500,
+    "log_every": 500,
+    "early_stop_patience": 10
+  }
+}

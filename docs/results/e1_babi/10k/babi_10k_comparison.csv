@@ -1,0 +1,6 @@
+model,seeds,err_mean_std (%),err_best (%),failed_best,paper_err (%),paper_failed,delta_best (%),avg_train_min
+transformer,3,11.54 ± 0.29,11.28,7,22.1,12.0,-10.83,19.2
+transformer-L8,1,24.84 ± 0.00,24.84,18,,,,7.8
+ut,3,10.19 ± 0.19,9.97,4,0.47,0.0,9.5,34.3
+ut_act,3,10.76 ± 0.41,10.38,4,0.29,0.0,10.1,37.5
+ut_act-bias_neg1,1,11.20 ± 0.00,11.2,5,,,,39.4

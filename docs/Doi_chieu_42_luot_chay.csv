@@ -1,0 +1,43 @@
+﻿Bài toán,Mô hình,Seed,Bước đã chạy,Bước tốt nhất,Tham số,Phút học,Ký tự 1-400 (%),Chuỗi 1-400 (%),Ký tự 41-400 (%),Chuỗi 41-400 (%),Lỗi bAbI (%),Tác vụ lỗi >5%,N+R n=1,N+R n=2,N+R n=3,N+R n=4,N+R n=5,N+R n=6,N+R n=7,N+R n=8,Nguồn
+Reverse,transformer,1,43000,43000,924800,18.2681,46.35597,29.53,45.81871,21.61531,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,transformer,2,51000,51000,924800,21.9695,47.87316,22.82,47.3515,14.16175,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,transformer,3,35000,35000,924800,14.9403,36.46156,20.3,35.82558,11.35833,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,transformer,4,31000,31000,924800,13.1907,33.49804,17.84,32.8319,8.61052,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,transformer,5,31000,31000,924800,13.68,36.96093,29.28,36.32981,21.34831,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,ut,1,10000,10000,465536,11.5856,13.63626,17.17,12.77206,7.86517,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,ut,2,13000,13000,465536,14.9111,20.70346,14.85,19.90913,5.28424,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,ut,3,23000,23000,465536,26.4733,16.91602,17.21,16.08368,7.90967,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,ut,4,24000,24000,465536,27.8169,7.12609,11.64,6.19563,1.71321,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,ut,5,19000,19000,465536,21.812,14.09636,16.47,13.23536,7.07531,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,ut_act,1,45000,45000,465794,66.0889,20.32157,17.43,19.52296,8.14329,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,ut-nooffset,1,12000,12000,465536,13.8214,2.75026,10.31,1.77554,0.22249,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,lstm,1,26000,26000,2243341,12.3469,9.52373,16.5,8.6169,7.10869,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,lstm,2,16000,16000,2243341,7.5874,11.29356,13.8,10.40558,4.11614,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,lstm,3,27000,27000,2243341,12.8697,12.70121,12.24,11.82623,2.36956,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,lstm,4,20000,20000,2243341,9.2882,5.57998,12.89,4.63372,3.10379,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,lstm,5,23000,23000,2243341,10.9951,12.85193,14.01,11.98042,4.36089,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,transformer-L8,1,32000,32000,3692672,42.8656,9.21936,13.98,8.30993,4.31639,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,transformer-L8,2,36000,36000,3692672,48.1174,7.65598,13.85,6.73169,4.17177,,,,,,,,,,,origin/that 1292d82 / results
+Reverse,ut-250k,1,250000,18000,465536,286.5044,14.34439,17.53,13.48633,8.26566,,,,,,,,,,,origin/that 1292d82 / results
+bAbI 10k,transformer-L8,1,10500,5500,1609404,7.75,,,,,24.835,18,,,,,,,,,docs/results/e1_babi/10k/babi_10k_transformer-L8_s1.json
+bAbI 10k,transformer,1,50000,50000,422844,19.01,,,,,11.49,7,,,,,,,,,docs/results/e1_babi/10k/babi_10k_transformer_s1.json
+bAbI 10k,transformer,2,50000,50000,422844,19.23,,,,,11.84,7,,,,,,,,,docs/results/e1_babi/10k/babi_10k_transformer_s2.json
+bAbI 10k,transformer,3,50000,49000,422844,19.24,,,,,11.275,7,,,,,,,,,docs/results/e1_babi/10k/babi_10k_transformer_s3.json
+bAbI 10k,ut_act-bias_neg1,1,46500,41500,226237,39.35,,,,,11.2,5,7.8963,7.477,8.9711,8.9849,8.9999,8.9999,8.9999,8.9999,docs/results/e1_babi/10k/babi_10k_ut_act-bias_neg1_s1.json
+bAbI 10k,ut_act,1,46000,41000,226237,36.48,,,,,11.2,5,5.7849,6.3932,7.6421,8.9017,8.6401,8.9476,8.9942,8.9981,docs/results/e1_babi/10k/babi_10k_ut_act_s1.json
+bAbI 10k,ut_act,2,50000,50000,226237,41.12,,,,,10.7,5,6.2454,6.4642,6.9807,8.943,8.5171,8.9999,8.9999,8.9999,docs/results/e1_babi/10k/babi_10k_ut_act_s2.json
+bAbI 10k,ut_act,3,44000,39000,226237,35.01,,,,,10.385,4,6.0333,6.5941,7.2298,8.7874,8.9398,8.9084,8.9999,8.9998,docs/results/e1_babi/10k/babi_10k_ut_act_s3.json
+bAbI 10k,ut,1,50000,47500,226108,34.84,,,,,9.97,4,,,,,,,,,docs/results/e1_babi/10k/babi_10k_ut_s1.json
+bAbI 10k,ut,2,50000,46500,226108,34.61,,,,,10.31,4,,,,,,,,,docs/results/e1_babi/10k/babi_10k_ut_s2.json
+bAbI 10k,ut,3,48500,43500,226108,33.59,,,,,10.29,4,,,,,,,,,docs/results/e1_babi/10k/babi_10k_ut_s3.json
+bAbI 1k,transformer-L8,1,9500,4500,1609146,5.56,,,,,26.18,18,,,,,,,,,docs/results/e1_babi/1k/babi_1k_transformer-L8_s1.json
+bAbI 1k,transformer,1,30000,29000,422586,8.1,,,,,17.5,12,,,,,,,,,docs/results/e1_babi/1k/babi_1k_transformer_s1.json
+bAbI 1k,transformer,2,30000,29500,422586,8.02,,,,,17.26,11,,,,,,,,,docs/results/e1_babi/1k/babi_1k_transformer_s2.json
+bAbI 1k,transformer,3,25500,20500,422586,6.84,,,,,18.045,13,,,,,,,,,docs/results/e1_babi/1k/babi_1k_transformer_s3.json
+bAbI 1k,ut_act-bias_neg1,1,30000,28500,225979,19.83,,,,,16.14,11,7.5464,7.079,6.3443,8.9799,8.9477,8.997,8.9996,8.9996,docs/results/e1_babi/1k/babi_1k_ut_act-bias_neg1_s1.json
+bAbI 1k,ut_act,1,25500,20500,225979,14.61,,,,,17.945,12,4.7863,4.4838,4.5213,5.2494,4.6918,4.8401,4.0795,4.285,docs/results/e1_babi/1k/babi_1k_ut_act_s1.json
+bAbI 1k,ut_act,2,30000,29500,225979,18.15,,,,,16.05,11,5.6433,5.6764,6.0262,4.8018,4.9306,4.647,4.99,4.4405,docs/results/e1_babi/1k/babi_1k_ut_act_s2.json
+bAbI 1k,ut_act,3,30000,30000,225979,17.53,,,,,17.51,11,5.3294,5.0077,5.274,5.0372,5.0569,4.8935,5.0138,5.0197,docs/results/e1_babi/1k/babi_1k_ut_act_s3.json
+bAbI 1k,ut,1,30000,28500,225850,16.17,,,,,13.985,8,,,,,,,,,docs/results/e1_babi/1k/babi_1k_ut_s1.json
+bAbI 1k,ut,2,30000,28000,225850,16.01,,,,,14.555,8,,,,,,,,,docs/results/e1_babi/1k/babi_1k_ut_s2.json
+bAbI 1k,ut,3,30000,28500,225850,16.11,,,,,14.115,8,,,,,,,,,docs/results/e1_babi/1k/babi_1k_ut_s3.json
